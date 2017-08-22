@@ -3,6 +3,7 @@ Welcome to the Paranoid Enhanced Kernel wiki!
 This Kernel is based off HyperX Kernel ( [HERE](https://forum.xda-developers.com/oneplus-3/oneplus-3--3t-cross-device-development/kernel-hyperx-t3648251) by xda-developer TheDemon12. With Just a few added tweaks that are not currently available in his kernel.
 
 **Features :**
+
 Note: This kernel only boots on custom roms for the OnePlus 3/3T (Won't boot on OOS/OB).
 Kernel has been based on AOSPA kernel source, thus battery life will be good. (PS. : kernel is not limited to -
 - AOSPA , will work on any custom rom)
